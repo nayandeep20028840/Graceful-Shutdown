@@ -1,0 +1,13 @@
+1. Verify that routes respond correctly under normal operating conditions.
+
+
+2. Verify that active requests complete successfully while new traffic is safely blocked.
+
+
+3. Force Immediate Exit (Double Trigger)
+
+
+4. Verify that active requests are aborted gracefully if they exceed the maximum soft shutdown window.
+
+
+5. Verify that the server forcefully kills raw TCP sockets if clients hold them open indefinitely (e.g. Keep-Alive pipes).
